@@ -6,9 +6,7 @@ To run Material Companion:
 2. Extract the file (if it's a .zip)
 3. Run `Material Companion.exe` (Windows) or `Material Companion` (MacOS) from within the folder, or open the .dmg file and drag `Material Companion` to the applications folder (MacOS)
 
-To update the Material Plane hardware you will additionally need to install the following:
-1. [Python](https://www.python.org/downloads/)
-2. [Pymcuprog](https://github.com/microchip-pic-avr-tools/pymcuprog)
+To update the Material Plane hardware you will need to install [Python v3](https://www.python.org/downloads/).
 
 #### Some notes for MacOS users
 On MacOS you will probably get a message that it can't be opened because the developer cannot be verified. To solve this:
