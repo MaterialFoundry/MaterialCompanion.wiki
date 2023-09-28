@@ -1,0 +1,80 @@
+The Material Plane tab allows you to update and configure the Material Plane hardware.
+
+There are 3 tabs:
+* Sensor - For updating and configuring the sensor
+* Base - For updating and configuring the base
+* Pen - For updating and configuring the pen
+
+# Sensor
+The sensor tab can be used to get a quick overview of important configuration settings, to connect to a WiFi network, and to update the firmware or webserver.
+
+### Reading the Sensor Configuration
+At the top of the tab, select the sensor USB port. The production sensor should show up as `COM## (Sensor)`. If it shows up as `COM## (Sensor - Update)`, reset the sensor using the reset button, making sure the `boot` button is not pressed. If the correct USB port does not show up, try refreshing the USB port list.<br>
+<br>
+You can then press the `Read` button, and after a few seconds all the configuration fields should be filled.
+
+### Connecting to a WiFi Access Point
+At the top of the tab, select the sensor USB port. The production sensor should show up as `COM## (Sensor)`. If it shows up as `COM## (Sensor - Update)`, reset the sensor using the reset button, making sure the `boot` button is not pressed. If the correct USB port does not show up, try refreshing the USB port list.<br>
+<br>
+You can then press the `Connect` button, after which a new window will appear.<br>
+In this new window you can press `Scan`. The sensor will then scan for local networks, which will be shown in the field below the `Scan` button. Select the access point you want to connect to, fill in the password, and press `Connect`.<br>
+Alternatively you can fill in the SSID (access point name) and password directly without scanning first.<br>
+Wait a few seconds for the sensor to restart and try reading the configuration (see above) to confirm that the sensor connected correctly.
+
+### Updating the Sensor Firmware and/or Webserver
+At the top of the tab, select the sensor USB port. The production sensor should show up as `COM## (Sensor - Update)`. If it shows up as `COM## (Sensor)`, press and hold the `boot` button on the sensor, followed by pressing the reset button for 1 second, and then release the `boot` button. If the correct USB port does not show up, try refreshing the USB port list.<br>
+<br>
+Under the `Update` section you can update the sensor firmware and/or webserver. An internet connection is required.<br>
+First, select the hardware variant of your sensor under `variant`.<br>
+Then, select which firmware and/or webserver versions you want to install. If you only want to install, for example, the webserver, select `None` for the firmware.<br>
+Lastly, press the `Update` button.<br>
+<br>
+A popup window should appear showing the update progress. You can press `Details` for more details on the progress. Once Material Companion states the update is successful you can restart the sensor.
+
+# Base
+The base tab can be used to view and edit the configuration settings and to update the base firmware.
+
+### Reading the Base Configuration
+At the top of the tab, select the dock USB port. The dock should show up as `COM## (Dock)`. If the correct USB port does not show up, try refreshing the USB port list.<br>
+<br>
+You can then press the `Read` button, and after a few seconds all the configuration fields should be filled.
+
+### Writing the Base Configuration
+After reading the configuration (see above), you can edit either the `Id` or `Touch Sensitivity` of the base. After making the changes, press the `Write` button.<br>
+A popup window should appear showing the update progress. You can press `Details` for more details on the progress.
+
+### Resetting the Base Configuration
+The base configuration can be reset to its default configuration by pressing the `Reset` button.<br>
+A popup window should appear showing the update progress. You can press `Details` for more details on the progress.
+
+### Updating the Base Firmware
+At the top of the tab, select the dock USB port. The dock should show up as `COM## (Dock)`. If the correct USB port does not show up, try refreshing the USB port list.<br>
+<br>
+Under the `Update` section you can update the base firmware. An internet connection is required.<br>
+Select which firmware versions you want to install, then press the `Update` button.<br>
+<br>
+A popup window should appear showing the update progress. You can press `Details` for more details on the progress.
+
+# Pen
+The pen tab can be used to view and edit the configuration settings and to update the pen firmware.
+
+### Reading the Pen Configuration
+At the top of the tab, select the dock USB port. The dock should show up as `COM## (Dock)`. If the correct USB port does not show up, try refreshing the USB port list.<br>
+<br>
+You can then press the `Read` button, and after a few seconds all the configuration fields should be filled.
+
+### Writing the Pen Configuration
+After reading the configuration (see above), you can edit either the `Id` or `Timeout` of the pen. After making the changes, press the `Write` button.<br>
+A popup window should appear showing the update progress. You can press `Details` for more details on the progress.
+
+### Resetting the Pen Configuration
+The pen configuration can be reset to its default configuration by pressing the `Reset` button.<br>
+A popup window should appear showing the update progress. You can press `Details` for more details on the progress.
+
+### Updating the Pen Firmware
+At the top of the tab, select the dock USB port. The dock should show up as `COM## (Dock)`. If the correct USB port does not show up, try refreshing the USB port list.<br>
+<br>
+Under the `Update` section you can update the pen firmware. An internet connection is required.<br>
+Select which firmware versions you want to install, then press the `Update` button.<br>
+<br>
+A popup window should appear showing the update progress. You can press `Details` for more details on the progress.
