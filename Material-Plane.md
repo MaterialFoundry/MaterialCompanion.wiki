@@ -1,9 +1,9 @@
 The Material Plane tab allows you to update and configure the Material Plane hardware.
 
 There are 3 tabs:
-* Sensor - For updating and configuring the sensor
-* Base - For updating and configuring the base
-* Pen - For updating and configuring the pen
+* [Sensor](https://github.com/MaterialFoundry/MaterialCompanion/wiki/Material-Plane#sensor) - For updating and configuring the sensor
+* [Base](https://github.com/MaterialFoundry/MaterialCompanion/wiki/Material-Plane#base) - For updating and configuring the base
+* [Pen](https://github.com/MaterialFoundry/MaterialCompanion/wiki/Material-Plane#pen) - For updating and configuring the pen
 
 # Sensor
 The sensor tab can be used to get a quick overview of important configuration settings, to connect to a WiFi network, and to update the firmware or webserver.
