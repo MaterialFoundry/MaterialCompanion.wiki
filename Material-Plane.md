@@ -32,7 +32,8 @@ Lastly, press the `Update` button.<br>
 A popup window should appear showing the update progress. You can press `Details` for more details on the progress. Once Material Companion states the update is successful you can restart the sensor.
 
 # Base
-The base tab can be used to view and edit the configuration settings and to update the base firmware.
+The base tab can be used to view and edit the configuration settings and to update the base firmware.<br>
+Please note that when reading or writing to the base, you need to use the dock slot with 3 pins and you cannot have a pen connected to the dock.
 
 ### Reading the Base Configuration
 At the top of the tab, select the dock USB port. The dock should show up as `COM## (Dock)`. If the correct USB port does not show up, try refreshing the USB port list.<br>
@@ -56,7 +57,8 @@ Select which firmware versions you want to install, then press the `Update` butt
 A popup window should appear showing the update progress. You can press `Details` for more details on the progress.
 
 # Pen
-The pen tab can be used to view and edit the configuration settings and to update the pen firmware.
+The pen tab can be used to view and edit the configuration settings and to update the pen firmware.<br>
+Please note that when reading or writing to the pen, you cannot have a base connected to base slot with 3 pins on the dock.
 
 ### Reading the Pen Configuration
 At the top of the tab, select the dock USB port. The dock should show up as `COM## (Dock)`. If the correct USB port does not show up, try refreshing the USB port list.<br>
