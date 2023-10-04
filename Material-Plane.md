@@ -4,6 +4,10 @@ The Material Plane tab allows you to update and configure the Material Plane har
 Material Companion requires [Python 3](https://www.python.org/), [pip](https://pypi.org/project/pip/) and [pymcuprog](https://github.com/microchip-pic-avr-tools/pymcuprog) to write to and read from the Material Plane hardware.<br>
 You will have to install Python yourself, but Material Companion will attempt to install pip and pymcuprog. If that fails, follow the installation instructions in the hyperlinks above to install them manually.
 
+#### Linux Users
+The USB drivers for the dock do not work properly for some Linux distributions (such as Ubuntu 22.04). When calling `dmesg | grep tty` you might get a message like `ch341-uart converter now disconnected from ttyUSB0`, because the USB interface is claimed by brltty. Most users will not need brltty, so you can probably uninstall it: `sudo apt remove brltty`.<br>
+You might also run into permission issues when Material Companion is trying to access a USB port: `Permission denied, cannot open /dev/ttyUSB0`. The easiest solution is to run `sudo chmod 666 /dev/ttyUSB0`.
+
 # Overview
 There are 3 tabs:
 * [Sensor](https://github.com/MaterialFoundry/MaterialCompanion/wiki/Material-Plane#sensor) - For updating and configuring the sensor
