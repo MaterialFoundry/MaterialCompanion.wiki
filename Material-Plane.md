@@ -1,7 +1,7 @@
 The Material Plane tab allows you to update and configure the Material Plane hardware.
 
 # Dependencies
-Material Companion requires [Python 3](https://www.python.org/), [pip](https://pypi.org/project/pip/) and [pymcuprog](https://github.com/microchip-pic-avr-tools/pymcuprog) to write to and read from the Material Plane hardware.<br>
+Material Companion requires [Python 3.10](https://www.python.org/), [pip](https://pypi.org/project/pip/) and [pymcuprog](https://github.com/microchip-pic-avr-tools/pymcuprog) to write to and read from the Material Plane hardware.<br>
 You will have to install Python yourself, but Material Companion will attempt to install pip and pymcuprog. If that fails, follow the installation instructions in the hyperlinks above to install them manually.
 
 #### Linux Users
