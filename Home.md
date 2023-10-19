@@ -1,5 +1,5 @@
 Material Companion is a companion app for the Material modules by Material Foundry.<br>
-Right now it only supports [Material Plane](https://github.com/MaterialFoundry/MaterialPlane), but in the future it will also support Material Keys and Material Deck.<br>
+Right now it supports [Material Plane](https://github.com/MaterialFoundry/MaterialPlane) and [Material Deck](https://github.com/MaterialFoundry/MaterialDeck), in the future it will also support [Material Keys](https://github.com/MaterialFoundry/MaterialKeys).<br>
 
 ## Installation
 Installation instructions [here](https://github.com/MaterialFoundry/MaterialCompanion/wiki/Installation)
