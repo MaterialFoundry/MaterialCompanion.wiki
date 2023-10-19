@@ -1,4 +1,5 @@
-The Material Plane tab allows you to update and configure the Material Plane hardware.
+The Material Plane tab allows you to update and configure the Material Plane hardware and use Material Companion to connect the Foundry module to the sensor.<br>
+This last option is required if your Foundry server is secured.
 
 # Dependencies
 Material Companion requires [Python 3.10](https://www.python.org/), [pip](https://pypi.org/project/pip/) and [pymcuprog](https://github.com/microchip-pic-avr-tools/pymcuprog) to write to and read from the Material Plane hardware.<br>
@@ -9,10 +10,32 @@ The USB drivers for the dock do not work properly for some Linux distributions (
 You might also run into permission issues when Material Companion is trying to access a USB port: `Permission denied, cannot open /dev/ttyUSB0`. The easiest solution is to run `sudo chmod 666 /dev/ttyUSB0`.
 
 # Overview
-There are 3 tabs:
+There are 4 tabs:
+* [Connection](https://github.com/MaterialFoundry/MaterialCompanion/wiki/Material-Plane#connection) - For configuring the connection between Foundry and the sensor
 * [Sensor](https://github.com/MaterialFoundry/MaterialCompanion/wiki/Material-Plane#sensor) - For updating and configuring the sensor
 * [Base](https://github.com/MaterialFoundry/MaterialCompanion/wiki/Material-Plane#base) - For updating and configuring the base
 * [Pen](https://github.com/MaterialFoundry/MaterialCompanion/wiki/Material-Plane#pen) - For updating and configuring the pen
+
+# Connection
+The connection tab is used to display and configure the connection between the Foundry module, sensor and Material Companion. This is used if a secured Foundry server is used or if the sensor can't connect directly to the Foundry client for another reason.<br>
+
+### Module Configuration
+To enable this, you must configure the module to connect through Material Companion in the sensor tab of the 'Material Plane Configuration', by selecting 'Connect Through Material Companion' at the 'Connection Mode' setting.<br>
+You then have to fill in the Material Companion IP address, which is displayed in the 'Overview' tab in Material Companion (localhost:3001 by default).<br>
+
+### Top Section
+In the top section of the 'Connection' tab you can see if Material Companion has connected to the Material Plane module or the sensor.<br>
+
+### Bottom Section
+In the bottom section of the 'Connection' tab you can find 2 settings:
+* **Connection Event**: This sets when Material Companion will attempt to connect to the sensor, with the following options:
+  * **When Module is Connected**: This will let Material Companion try to connect to the sensor as soon as Material Companion is connected to the Material Plane module
+  * **When Material Companion Starts**: This will let Material Companion try to connect to the sensor as soon as Material Companion starts
+  * **Manual**: This will only let Material Companion try to connect when you press the 'Connect' button under the 'Sensor IP Address' setting
+* **Sensor IP Address**: The IP address of the sensor. By default this is `materialsensor.local:3000` but this can be configured on the sensor's webserver. Alternatively you can use the actual IP address which you can find by connecting the sensor to your computer using a USB cable and read the data in the Sensor tab (see below for more info).
+  * **Connect/Disconnect Button**: With this button you can force Material Companion to try to make a connection to the sensor
+
+![](https://github.com/MaterialFoundry/MaterialCompanion/blob/main/img/MP-Connection.png?raw=true)
 
 # Sensor
 The sensor tab can be used to get a quick overview of important configuration settings, to connect to a WiFi network, and to update the firmware or webserver.
@@ -40,6 +63,8 @@ Lastly, press the `Update` button.<br>
 <br>
 A popup window should appear showing the update progress. You can press `Details` for more details on the progress. Once Material Companion states the update is successful you can restart the sensor.
 
+![](https://github.com/MaterialFoundry/MaterialCompanion/blob/main/img/MP-Sensor.png?raw=true)
+
 # Base
 The base tab can be used to view and edit the configuration settings and to update the base firmware.<br>
 Please note that when reading or writing to the base, you need to use the dock slot with 3 pins and you cannot have a pen connected to the dock.
@@ -65,6 +90,8 @@ Select which firmware versions you want to install, then press the `Update` butt
 <br>
 A popup window should appear showing the update progress. You can press `Details` for more details on the progress.
 
+![](https://github.com/MaterialFoundry/MaterialCompanion/blob/main/img/MP-Base.png?raw=true)
+
 # Pen
 The pen tab can be used to view and edit the configuration settings and to update the pen firmware.<br>
 Please note that when reading or writing to the pen, you cannot have a base connected to base slot with 3 pins on the dock.
@@ -89,3 +116,5 @@ Under the `Update` section you can update the pen firmware. An internet connecti
 Select which firmware versions you want to install, then press the `Update` button.<br>
 <br>
 A popup window should appear showing the update progress. You can press `Details` for more details on the progress.
+
+![](https://github.com/MaterialFoundry/MaterialCompanion/blob/main/img/MP-Pen.png?raw=true)
